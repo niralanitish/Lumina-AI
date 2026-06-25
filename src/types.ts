@@ -5,17 +5,18 @@ export interface ChatMessage {
   timestamp: string;
 }
 
+export interface ChatSession {
+  id: string;
+  title: string;
+  updatedAt: string;
+  messages: ChatMessage[];
+}
+
 export interface HealthStatus {
   status: string;
   timestamp: string;
   apiKeyConfigured: boolean;
   aiConnected: boolean;
-}
-
-export interface ApiEndpointDoc {
-  method: "GET" | "POST";
-  path: string;
-  description: string;
-  payload?: string;
-  response: string;
+  activeSessions: number;
+  uptime: number;
 }

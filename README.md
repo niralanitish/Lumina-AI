@@ -1,74 +1,55 @@
-# Nova AI
+# Lumina AI
 
-**Internship ID:** CTTS114
+**Internship ID:** CTTS122  
+**Deployment Platform:** Render  
 
-A modern full-stack AI Assistant platform built with React, TypeScript, Node.js, Express, Vite, and Google Gemini AI.
+Lumina AI is a premium, commercial-grade full-stack AI assistant powered by Google Gemini. It features a unique frosted glassmorphism UI, a robust 4-panel layout, and in-memory multi-chat support for an enterprise-level SaaS experience.
 
-## 🚀 Live Demo
+## Features
+- **Google Gemini Integration**: Secure backend proxy for GenAI API with retry and timeout logic.
+- **Premium UI**: Frosted glassmorphism, floating panels, smooth animations, and beautiful typography.
+- **Multi-Chat System**: Manage multiple distinct conversations, rename chats, and seamlessly switch between them.
+- **Developer Tools**: Markdown rendering, syntax highlighting, and copy-to-clipboard functionality.
+- **Live Widgets**: Real-time tracking of AI status, session statistics, and token usage.
 
-Add your deployed Render URL after deployment:
+## Tech Stack
+- Frontend: React 19, TypeScript, Vite, Tailwind CSS 4, Framer Motion
+- Backend: Node.js, Express, TypeScript
+- AI: Google GenAI SDK (`@google/genai`)
 
-https://your-render-url.onrender.com
+## Setup Instructions
 
----
+1. **Install Dependencies**
+   ```bash
+   npm install
+   ```
 
-## ✨ Features
+2. **Environment Variables**
+   Create a `.env` file in the root directory:
+   ```env
+   GEMINI_API_KEY=your_google_gemini_api_key
+   PORT=3000
+   ```
 
-* AI-Powered Chat Assistant
-* Google Gemini Integration
-* Smart Fallback Responses
-* Conversation History
-* Suggested Prompts
-* Markdown Rendering
-* Responsive Design
-* Modern Glassmorphism UI
+3. **Run the Development Server**
+   ```bash
+   npm run dev
+   ```
+   This will start both the Express backend and the Vite frontend on `http://localhost:3000`.
 
----
+## Deployment Guide (Render)
 
-## ⚙️ Environment Variables
+1. Connect your GitHub repository to a new **Web Service** on Render.
+2. Ensure the Build Command is set to:
+   ```bash
+   npm install && npm run build
+   ```
+3. Ensure the Start Command is set to:
+   ```bash
+   npm start
+   ```
+4. Set the following Environment Variables in the Render dashboard:
+   - `GEMINI_API_KEY`: Your secret key.
+   - `NODE_ENV`: `production`
 
-GEMINI_API_KEY=your_gemini_api_key
-
-NODE_ENV=production
-
-PORT=3000
-
----
-
-## ☁️ Render Deployment
-
-### Build Command
-
-npm install && npm run build
-
-### Start Command
-
-npm start
-
-### Environment Variables
-
-GEMINI_API_KEY=your_gemini_api_key
-
-NODE_ENV=production
-
-PORT=3000
-
----
-
-## 📌 Internship Submission Details
-
-Project Name: Nova AI
-
-Internship ID: CTTS114
-
-Project Type: Full-Stack AI Assistant Platform
-
-Deployment Platform: Render
-
----
-
-## 👨‍💻 Author
-
-Rishitha Kura
-
-Internship Project Submission – CTTS114
+Render will automatically handle the `PORT` variable. The application will serve the built static Vite assets (`dist` folder) seamlessly through the Express backend.
