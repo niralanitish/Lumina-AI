@@ -1,55 +1,125 @@
-# Lumina AI
+# ✨ Lumina AI
 
-**Internship ID:** CTTS122  
-**Deployment Platform:** Render  
+**Internship ID:** CTTS122
 
-Lumina AI is a premium, commercial-grade full-stack AI assistant powered by Google Gemini. It features a unique frosted glassmorphism UI, a robust 4-panel layout, and in-memory multi-chat support for an enterprise-level SaaS experience.
+Lumina AI is a production-ready AI assistant built using **React, TypeScript, Node.js, Express, and Google Gemini AI**. It delivers intelligent conversations through a modern SaaS interface with real-time AI responses, markdown rendering, conversation history, and responsive design.
 
-## Features
-- **Google Gemini Integration**: Secure backend proxy for GenAI API with retry and timeout logic.
-- **Premium UI**: Frosted glassmorphism, floating panels, smooth animations, and beautiful typography.
-- **Multi-Chat System**: Manage multiple distinct conversations, rename chats, and seamlessly switch between them.
-- **Developer Tools**: Markdown rendering, syntax highlighting, and copy-to-clipboard functionality.
-- **Live Widgets**: Real-time tracking of AI status, session statistics, and token usage.
+---
 
-## Tech Stack
-- Frontend: React 19, TypeScript, Vite, Tailwind CSS 4, Framer Motion
-- Backend: Node.js, Express, TypeScript
-- AI: Google GenAI SDK (`@google/genai`)
+## 🚀 Features
 
-## Setup Instructions
+* 🤖 Google Gemini AI Integration
+* 💬 Intelligent AI Chat
+* 📝 Markdown Rendering
+* 💻 Syntax Highlighted Code Blocks
+* 📋 Copy AI Responses
+* 📚 Conversation History
+* 🔄 Clear Chat History
+* ⚡ Typing Animation
+* 🎨 Premium Glassmorphism UI
+* 📱 Fully Responsive Design
+* 🔒 Secure Environment Variable Configuration
 
-1. **Install Dependencies**
-   ```bash
-   npm install
-   ```
+---
 
-2. **Environment Variables**
-   Create a `.env` file in the root directory:
-   ```env
-   GEMINI_API_KEY=your_google_gemini_api_key
-   PORT=3000
-   ```
+## 🛠️ Tech Stack
 
-3. **Run the Development Server**
-   ```bash
-   npm run dev
-   ```
-   This will start both the Express backend and the Vite frontend on `http://localhost:3000`.
+### Frontend
 
-## Deployment Guide (Render)
+* React 19
+* TypeScript
+* Vite
 
-1. Connect your GitHub repository to a new **Web Service** on Render.
-2. Ensure the Build Command is set to:
-   ```bash
-   npm install && npm run build
-   ```
-3. Ensure the Start Command is set to:
-   ```bash
-   npm start
-   ```
-4. Set the following Environment Variables in the Render dashboard:
-   - `GEMINI_API_KEY`: Your secret key.
-   - `NODE_ENV`: `production`
+### Backend
 
-Render will automatically handle the `PORT` variable. The application will serve the built static Vite assets (`dist` folder) seamlessly through the Express backend.
+* Node.js
+* Express
+* Google Gemini SDK
+
+### Deployment
+
+* Render
+
+---
+
+## 🌐 Live Demo
+
+https://lumina-ai-j28v.onrender.com/
+
+---
+
+## ⚙️ Environment Variables
+
+Create a `.env` file.
+
+```env
+GEMINI_API_KEY=YOUR_GEMINI_API_KEY
+NODE_ENV=production
+PORT=3000
+```
+
+---
+
+## 📦 Installation
+
+```bash
+npm install
+```
+
+Run locally
+
+```bash
+npm run dev
+```
+
+Build
+
+```bash
+npm run build
+```
+
+Start
+
+```bash
+npm start
+```
+
+---
+
+## 📁 Project Structure
+
+```
+src/
+server/
+public/
+dist/
+package.json
+vite.config.ts
+server.ts
+```
+
+---
+
+## 🚀 Deployment
+
+Deploy on Render using:
+
+Build Command
+
+```
+npm install && npm run build
+```
+
+Start Command
+
+```
+npm start
+```
+
+---
+
+## 👨‍💻 Internship Project
+
+**Project Name:** Lumina AI
+
+**Internship ID:** CTTS122
